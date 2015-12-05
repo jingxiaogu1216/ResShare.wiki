@@ -1,0 +1,29 @@
+Welcome to the ResShare wiki!
+
+#路由：
+##首页(/)
+主页: /
+
+注册: /register
+
+登录: /login
+
+登出: /logout
+
+##我的个人主页(/user/profile)
+我的个人主页: /user/profile
+
+修改个人主页信息: /user/profile/edit
+
+修改头像: /user/profile/avatar
+
+##我的个人简历主页(/user/profile/resume)
+上传简历: /user/profile/resume/upload
+
+更新简历: /user/profile/resume/update
+
+删除简历: /user/profile/resume/delete
+
+
+
+

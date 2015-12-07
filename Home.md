@@ -44,6 +44,8 @@ Welcome to the ResShare wiki!
 
 #DB
 ##User DB
+username
+
 first name
 
 lastname

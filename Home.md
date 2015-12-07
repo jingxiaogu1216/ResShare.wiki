@@ -60,7 +60,7 @@ interested_field
 
 resume([{url: xxx, name: xxx}])
 
-avatar
+avatar({url: xxx, name: xxx})
 
 ##Redis
 token -> email

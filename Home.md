@@ -14,6 +14,8 @@ Welcome to the ResShare wiki!
 
 忘记密码: /forgot
 
+重发激活账户邮件: /resend
+
 ##我的个人主页(/user/profile)
 我的个人主页: /user/profile
 

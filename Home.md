@@ -10,10 +10,16 @@ Welcome to the ResShare wiki!
 
 登出: /logout
 
+验证账户是否激活: /verify
+
+忘记密码: /forgot
+
 ##我的个人主页(/user/profile)
 我的个人主页: /user/profile
 
 修改个人主页信息: /user/profile/edit
+
+重置密码: /user/profile/password/reset
 
 修改头像: /user/profile/avatar
 

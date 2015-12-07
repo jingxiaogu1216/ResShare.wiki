@@ -32,6 +32,34 @@ Welcome to the ResShare wiki!
 ##发布简历页面(/user/profile/resume/publish)
 
 
+#DB
+##User DB
+first name
+
+lastname
+
+email(unique)
+
+password
+
+status(0:未激活, 1:激活)
+
+company
+
+interested_field
+
+resume([{url: xxx, name: xxx}])
+
+avatar
+
+##Redis
+token -> email
+
+##Resume DB
+url
+
+commments([{email: xxx, comments: xxx}])
+
 
 
 

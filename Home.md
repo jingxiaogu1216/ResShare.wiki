@@ -76,6 +76,10 @@ rid
 
 url
 
+subject
+
+content
+
 tag([String])
 
 status(0: 未分享, 1: 已分享)

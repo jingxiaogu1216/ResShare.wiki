@@ -58,7 +58,7 @@ status(0:未激活, 1:激活)
 
 company
 
-interested_field
+interested_field([String])
 
 resume([{url: xxx, name: xxx}])
 
@@ -69,7 +69,7 @@ token -> email
 
 ##Resume DB
 url
-
+tag([String])
 commments([{email: xxx, comment: xxx}])
 
 

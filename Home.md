@@ -62,7 +62,7 @@ company
 
 interested_field([String])
 
-avatar({url: xxx, rid: xxx})
+avatar({url: xxx, aid: xxx})
 
 ##Redis
 token -> uid

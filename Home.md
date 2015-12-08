@@ -76,6 +76,8 @@ rid
 
 url
 
+link
+
 subject
 
 content

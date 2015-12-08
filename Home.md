@@ -50,6 +50,8 @@ first name
 
 lastname
 
+uid
+
 email(unique)
 
 password
@@ -60,19 +62,23 @@ company
 
 interested_field([String])
 
-resume([{url: xxx, name: xxx}])
-
-avatar({url: xxx, name: xxx})
+avatar({url: xxx, rid: xxx})
 
 ##Redis
-token -> email
+token -> uid
 
 ##Resume DB
+uid
+
+rid
+
 url
 
 tag([String])
 
-commments([{email: xxx, comment: xxx}])
+status(0: 未分享, 1: 已分享)
+
+commments([{uid: xxx, comment: xxx}])
 
 
 

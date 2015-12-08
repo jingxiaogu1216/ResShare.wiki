@@ -70,7 +70,7 @@ token -> email
 ##Resume DB
 url
 
-commments([{email: xxx, comments: xxx}])
+commments([{email: xxx, comment: xxx}])
 
 
 

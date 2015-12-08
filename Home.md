@@ -70,6 +70,8 @@ token -> uid
 ##Resume DB
 uid
 
+username
+
 rid
 
 url

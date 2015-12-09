@@ -2,7 +2,6 @@ Welcome to the ResShare wiki!
 
 #路由：
 
-注意：所有的数据的url是对应路由加上'/data'，比如我的个人主页/user/profile这个路径的数据源是/user/profile/data
 ##首页
 主页: /  `(home_page.ejs)`
 

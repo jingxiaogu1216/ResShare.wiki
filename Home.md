@@ -43,6 +43,8 @@ Welcome to the ResShare wiki!
 
 删除简历: /user/resume/delete
 
+分享简历: /user/resume/share
+
 添加评论: /user/resume/comment(post)
 
 删除评论: /user/resume/comment(delete)

@@ -39,8 +39,6 @@ Welcome to the ResShare wiki!
 
 上传简历: /user/resume/upload 
 
-更新简历: /user/resume/update
-
 删除简历: /user/resume/delete
 
 分享简历: /user/resume/share

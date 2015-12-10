@@ -22,7 +22,7 @@ Welcome to the ResShare wiki!
 
 新鲜事数据源: /user/data
 
-搜索引擎: /user/search/?type=xxx+yyy&kw=xxx+yyy
+搜索引擎: /user/search/?kw=xxx+yyy
 
 
 ##用户主页

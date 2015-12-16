@@ -24,6 +24,8 @@ Welcome to the ResShare wiki!
 
 搜索引擎: /user/search/?kw=xxx+yyy
 
+搜索结果数据源: /user/search/data
+
 
 ##用户主页
 用户主页: /user/profile `(profile.ejs)`
@@ -40,6 +42,8 @@ Welcome to the ResShare wiki!
 上传简历: /user/resume/upload 
 
 删除简历: /user/resume/delete
+
+awsconfig数据源: /user/resume/aws/data
 
 分享简历: /user/resume/share
 
@@ -106,6 +110,22 @@ tag([String])
 status(0: 未分享, 1: 已分享)
 
 commments([{uid: xxx, comment: xxx}])
+
+#数据格式
+新鲜事界面:{"user": UserDB, "resume": [ResumeDB]}
+
+搜索结果显示界面: [ResumeDB]
+
+用户主页: [UserDB]
+
+用户简历主页: [ResumeDB]
+
+上传，删除简历传给前端awsconfig: {"accessKeyId": xxx, "secretAccessKey": xxx, "region": xxx}
+
+某个简历: [ResumeDB]
+
+
+
 
 
 

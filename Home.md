@@ -42,6 +42,8 @@ Welcome to the ResShare wiki!
 
 修改头像: /user/profile/avatar/edit 
 
+数据源: /profile/:uid/data
+
 ##我的个人简历主页
 我的个人简历主页: /user/resume `(user_resume.ejs)`
 

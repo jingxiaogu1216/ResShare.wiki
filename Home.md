@@ -97,6 +97,8 @@ username
 
 rid
 
+avatar({url: xxx, aid: xxx})
+
 url
 
 link

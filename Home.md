@@ -28,7 +28,13 @@ Welcome to the ResShare wiki!
 
 
 ##用户主页
-用户主页: /user/profile `(profile.ejs)`
+用户主页信息: /user/profile/info `(profile_info.ejs)`
+
+用户主页修改密码: /user/profile/admin `(profile_admin.ejs)`
+
+用户主页主题: /user/profile/topic `(profile_topic.ejs)`
+
+用户主页通知中心 :/user/profile/notification `(profile_notification.ejs)`
 
 修改个人主页信息: /user/profile/info/edit
 

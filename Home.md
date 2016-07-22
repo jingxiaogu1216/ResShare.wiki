@@ -4,6 +4,7 @@ Welcome to the ResShare wiki!
 
 ##首页
 主页: /  `(home_page.ejs)`
+
 注册: /register `(register.ejs)`
 
 登录: /login `(login.ejs)`
